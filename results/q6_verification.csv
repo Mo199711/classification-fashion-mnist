@@ -1,0 +1,2 @@
+modele,batch_size,graine,erreur_evaluation,erreur_recalculee_argmax,nb_erreurs,nb_images
+cnn_32_64,32,0,0.0839,0.0839,839,10000

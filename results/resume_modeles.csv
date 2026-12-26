@@ -1,0 +1,7 @@
+question,modele,batch_size,nb_parametres,nb_graines,erreur_validation_moyenne,erreur_test_moyenne,erreur_test_ecart_type,duree_moyenne_s
+Q2,perceptron,32,7850,3,0.1582,0.1651,0.0056,4.5667
+Q3,mlp_2x784,32,1238730,3,0.1241,0.1342,0.0125,29.6000
+Q3,mlp_2x784,64,1238730,3,0.1188,0.1291,0.0032,16.5333
+Q3,mlp_2x784,128,1238730,3,0.1123,0.1226,0.0036,11.2667
+Q4,cnn_64_32,32,610346,3,0.0828,0.0902,0.0016,157.6667
+Q5,cnn_32_64,32,1199882,3,0.0796,0.0860,0.0043,174.9000
